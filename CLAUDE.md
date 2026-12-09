@@ -108,7 +108,6 @@ The `purinkle` account can push to `thoughtbot/dotfiles` directly, so a fork is 
 This repo has one author, and still uses pull requests for everything.
 
 - Make the branch first, with `g create-branch <branch-name>`. Never `git checkout -b`. It pushes the branch to GitHub before you start, so the branch exists in one place from the beginning.
-- One pull request holds exactly one commit. The pull request title and body match that commit's.
 - Commit messages follow [tbaggery][] and the thoughtbot [gitmessage][]: a capitalised title in the imperative of 50 characters or less with no full stop, a blank line, then a body wrapped at 72 columns saying why the change was made, how it solves the problem, and any side effects.
 - The title's first word is one of the summary keywords from [git-commit-message][]: Add, Drop, Fix, Bump, Make, Start, Stop, Optimize, Document, Refactor, Reformat, Rearrange, Redraw, Reword, Revise.
 
