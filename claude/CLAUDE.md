@@ -13,8 +13,6 @@ Version controlled at `~/dotfiles-local/claude/CLAUDE.md` and linked to
 - Make the branch first, with `g create-branch <branch-name>`, before changing
   anything. Never `git checkout -b`. It pushes the branch before you start, so
   the branch exists in one place from the beginning.
-- One pull request holds exactly one commit. The pull request title and body
-  match that commit's. The pull request body does not need the 72 column wrap.
 - Never stack a pull request on another branch. Deleting the base makes GitHub
   mark the child Closed rather than Merged.
 - Merge locally, never with the GitHub button:
